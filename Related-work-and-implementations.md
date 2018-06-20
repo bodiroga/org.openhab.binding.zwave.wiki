@@ -1,0 +1,2 @@
+[ESH first implementation of a Serial-over-IP layer](https://github.com/eclipse/smarthome/pull/5560#issuecomment-398770471)
+The layer is intended to be transparent to the user and binding and make it possible without the need for any implementation on the binding-side.
